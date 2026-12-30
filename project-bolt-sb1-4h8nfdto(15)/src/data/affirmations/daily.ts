@@ -110,7 +110,7 @@ export const dailyAffirmations: Affirmation[] = [
     id: 'you-belong',
     category: 'belonging',
     teaser: 'You belong just as you are...',
-    full: 'You have a place in this world. Your voice, your presence—they matter deeply. 🌍',
+    full: 'You have a place in this world. Your voice, your presence, they matter deeply. 🌍',
     tags: ['belonging', 'acceptance', 'worth']
   },
   {
@@ -320,7 +320,7 @@ export const dailyAffirmations: Affirmation[] = [
     id: 'blooming-time',
     category: 'growth',
     teaser: 'You are blooming at the right time...',
-    full: 'There’s no rush. Every flower blooms when it’s ready—so will you. 🌼',
+    full: 'There’s no rush. Every flower blooms when it’s ready, and so will you. 🌼',
     tags: ['growth', 'patience', 'bloom']
   },
   {
@@ -453,7 +453,7 @@ export const dailyAffirmations: Affirmation[] = [
     id: 'blooming-time',
     category: 'growth',
     teaser: 'You are blooming at the right time...',
-    full: 'There’s no rush. Every flower blooms when it’s ready—so will you. 🌼',
+    full: 'There’s no rush. Every flower blooms when it’s ready, and so will you. 🌼',
     tags: ['growth', 'patience', 'bloom']
   },
   {
@@ -649,7 +649,7 @@ export const dailyAffirmations: Affirmation[] = [
     id: 'inner-compass',
     category: 'trust',
     teaser: 'Your inner compass is guiding you...',
-    full: 'Listen closely to your intuition—it always points you in the right direction. 🧭',
+    full: 'Listen closely to your intuition; it always points you in the right direction. 🧭',
     tags: ['trust', 'intuition', 'guidance']
   },
   {
@@ -782,7 +782,7 @@ export const dailyAffirmations: Affirmation[] = [
     id: 'inner-compass',
     category: 'trust',
     teaser: 'Your inner compass is guiding you...',
-    full: 'Listen closely to your intuition—it always points you in the right direction. 🧭',
+    full: 'Listen closely to your intuition; it always points you in the right direction. 🧭',
     tags: ['trust', 'intuition', 'guidance']
   },
   {
